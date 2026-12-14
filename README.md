@@ -100,7 +100,7 @@ AirCursor tells you when a new version is out and shows what's new. Click **Inst
 
 ## Troubleshooting
 
-**Bluetooth headphones connect, but AirCursor keeps waiting for motion.** AirCursor needs motion data from [supported headphones](#requirements). If your headphones only provide audio, you can keep them selected under **System Settings › Sound › Output** and use the Mac's camera-based [Head Pointer](https://support.apple.com/en-ca/guide/mac-help/mchlb2d4782b/mac). In **System Settings › Accessibility › Pointer Control**, turn on **Head Pointer**. For hands-free clicks, turn on **Alternate Pointer Actions**, click its info button, and assign a facial expression to **Left Click**.
+**Bluetooth headphones connect, but AirCursor keeps waiting for motion.** AirCursor needs motion data from [supported headphones](#requirements). If your headphones only provide audio, you can keep them selected and use [the built-in macOS controls for pointing, clicking, scrolling, and switching desktops](docs/macos-head-pointer.md).
 
 **The pointer doesn't move.** AirPods only send head-tracking data to the device they're *playing audio for*. If your iPhone has them, or your Mac's sound output is set to its speakers, no motion arrives. Put the AirPods in, then choose them under **Control Center › Sound**. AirCursor switches the Mac's output to your AirPods automatically when it can, and warns you when it can't.
 
